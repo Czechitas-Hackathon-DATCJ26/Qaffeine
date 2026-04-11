@@ -1,233 +1,258 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="cs">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Qaffeine</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Sora:wght@400;600;700&family=Space+Mono&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
 
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Qaffeine</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:wght@400;500;600;700;800&family=Montserrat:wght@400;500;600;700&family=Sora:wght@400;600;700&family=Space+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
-</head>
+  <body>
+    <!-- HERO SECTION -->
+    <section>
+      <img src="./images/hero-bg.png" alt="Qaffeine" />
+    </section>
 
-<body>
-
-  <!-- HERO SECTION -->
-  <section class="hero">
-    <img src="./images/hero-bg.png" alt="Qaffeine" class="hero-img">
-  </section>
-
-  <!-- TEAM SECTION -->
-  <section class="team-section">
-    <span class="team-label">MEET THE TEAM</span>
-    <h2 class="team-subtitle">Freshly ground testers</h2>
-    <div class="team-cards">
-      <a href="" class="team-card">
-        <i data-lucide="coffee"></i>
-        <span class="team-name">Markéta</span>  
-        <span class="team-role">BATCH BREWER</span>
-        <span class="team-desc">Calm, reliable, strategic</span>
-      </a>
-      <div class="team-card">
-        <i data-lucide="zap"></i>
-        <span class="team-name">Lucie C.</span>
-        <span class="team-role">CORTADO SHOT</span>
-        <span class="team-desc">Precise, fast, intense</span>
-      </div>
-      <div class="team-card">
-        <i data-lucide="timer"></i>
-        <span class="team-name">Karolína</span>
-        <span class="team-role">BATCH BREWER</span>
-        <span class="team-desc">Patient, thorough, systematic</span>
-      </div>
-      <div class="team-card">
-        <i data-lucide="target"></i>
-        <span class="team-name">Lucie F.</span>
-        <span class="team-role">FLAT WHITE</span>
-        <span class="team-desc">Balanced, direct, relentless</span>
-      </div>
-    </div>
-    <div class="cta-row">
-      <a href="" class="btn-primary">
-        <i data-lucide="coffee"></i>
-        <span>GRAB A QAFFEINE</span>
-      </a>
-      <a href="#" class="btn-secondary">
-        <i data-lucide="cup-soda"></i>
-        <span>SEE OUR BREWS</span>
-      </a>
-    </div>
-  </section>
-
-  <!-- SPRINT BOARD SECTION -->
-  <section>
-    <h2>SPRINT BOARD</h2>
-    <div></div>
-    <div>
-      <!-- Backlog Column -->
-      <div>
-        <div>
-          <span></span>
-          <span>BACKLOG</span>
-          <span>3</span>
+    <!-- TEAM SECTION -->
+    <section class="team-section">
+      <span class="team-label">MEET THE TEAM</span>
+      <h2 class="team-subtitle">Freshly ground testers</h2>
+      <div class="team-cards">
+        <a href="" class="team-card">
+          <i data-lucide="coffee"></i>
+          <span class="team-name">Markéta</span>
+          <span class="team-role">BATCH BREWER</span>
+          <span class="team-desc">Calm, reliable, strategic</span>
+        </a>
+        <div class="team-card">
+          <i data-lucide="zap"></i>
+          <span class="team-name">Lucie C.</span>
+          <span class="team-role">CORTADO SHOT</span>
+          <span class="team-desc">Precise, fast, intense</span>
         </div>
-        <div></div>
-        <div>
-          <span>API</span>
-          <span>Write E2E tests for login flow</span>
-          <span>QA-1042 · 3 pts</span>
+        <div class="team-card">
+          <i data-lucide="timer"></i>
+          <span class="team-name">Karolína</span>
+          <span class="team-role">BATCH BREWER</span>
+          <span class="team-desc">Patient, thorough, systematic</span>
         </div>
-        <div>
-          <span>UI</span>
-          <span>Validate responsive breakpoints</span>
-          <span>QA-1043 · 2 pts</span>
-        </div>
-        <div>
-          <span>PERF</span>
-          <span>Load test payment gateway</span>
-          <span>QA-1044 · 5 pts</span>
+        <div class="team-card">
+          <i data-lucide="target"></i>
+          <span class="team-name">Lucie F.</span>
+          <span class="team-role">FLAT WHITE</span>
+          <span class="team-desc">Balanced, direct, relentless</span>
         </div>
       </div>
-      <!-- In QA Sprint Column -->
-      <div>
-        <div>
-          <span></span>
-          <span>IN QA SPRINT</span>
-          <span>3</span>
-        </div>
-        <div></div>
-        <div>
-          <span>SMOKE</span>
-          <span>Regression suite — checkout</span>
-          <span>QA-1038 · 8 pts · In Progress</span>
-        </div>
-        <div>
-          <span>INTEG</span>
-          <span>Cross-browser compat matrix</span>
-          <span>QA-1039 · 5 pts · Review</span>
-        </div>
-        <div>
-          <span>A11Y</span>
-          <span>WCAG audit — form inputs</span>
-          <span>QA-1040 · 3 pts · Blocked</span>
-        </div>
+      <div class="cta-row">
+        <a href="" class="btn-primary">
+          <i data-lucide="coffee"></i>
+          <span>GRAB A QAFFEINE</span>
+        </a>
+        <a href="#" class="btn-secondary">
+          <i data-lucide="cup-soda"></i>
+          <span>SEE OUR BREWS</span>
+        </a>
       </div>
-      <!-- Defects Column -->
-      <div>
-        <div>
-          <span></span>
-          <span>DEFECTS</span>
-          <span>2</span>
-        </div>
-        <div></div>
-        <div>
-          <span>P1</span>
-          <span>Cart total miscalculation on iOS</span>
-          <span>BUG-287 · Critical · 2d ago</span>
-        </div>
-        <div>
-          <span>P2</span>
-          <span>Search results 500 on empty query</span>
-          <span>BUG-291 · Major · 6h ago</span>
-        </div>
-      </div>
-    </div>
-    <div>
-      <span>I ❤ BUG HUNTING</span>
-    </div>
-  </section>
+    </section>
 
-  <!-- FUN QA DICTIONARY SECTION -->
-  <section>
-    <div>
-      <span>
-        <i data-lucide="heart"></i>
-        GIRLS IN QA EDITION
-      </span>
-      <h2>THE QAFFEINE DICTIONARY</h2>
-      <p>Essential terms redefined by women who actually test the code</p>
-    </div>
-    <div>
-      <div>
-        <div>
-          <div class="dict-word word-a">
-            <i data-lucide="coffee"></i>
-            <span>"It works on my machine"</span>
+    <!-- SPRINT BOARD SECTION -->
+    <section class="sprint-section">
+      <h2 class="sprint-title">SPRINT BOARD</h2>
+      <div class="sprint-title-accent"></div>
+      <div class="sprint-columns">
+        <!-- Backlog Column -->
+        <div class="sprint-column col-backlog">
+          <div class="col-header">
+            <span class="col-dot dot-a"></span>
+            <span class="col-title col-title-a">BACKLOG</span>
+            <span class="col-count count-a">3</span>
           </div>
-          <p>Translation: I didn't test it anywhere else and I'm hoping you won't either.</p>
-        </div>
-        <div>
-          <div class="dict-word word-b">
-            <i data-lucide="shield"></i>
-            <span>"Minor UI issue"</span>
+          <div class="col-divider divider-a"></div>
+          <div class="task-card">
+            <span class="task-tag tag-backlog">API</span>
+            <span class="task-title">Write E2E tests for login flow</span>
+            <span>QA-1042 · 3 pts</span>
           </div>
-          <p>What the dev calls it when the entire page looks like a Picasso painting on mobile.</p>
+          <div class="task-card">
+            <span class="task-tag tag-backlog">UI</span>
+            <span class="task-title">Validate responsive breakpoints</span>
+            <span class="task-meta">QA-1043 · 2 pts</span>
+          </div>
+          <div class="task-card">
+            <span class="task-tag tag-backlog">PERF</span>
+            <span class="task-title">Load test payment gateway</span>
+            <span class="task-meta">QA-1044 · 5 pts</span>
+          </div>
+        </div>
+        <!-- In QA Sprint Column -->
+        <div class="sprint-column col-qa">
+          <div class="col-header">
+            <span class="col-dot dot-b"></span>
+            <span class="col-title col-title-b">IN QA SPRINT</span>
+            <span class="col-count count-b">3</span>
+          </div>
+          <div class="col-divider divider-b"></div>
+          <div class="task-card">
+            <span class="task-tag tag-qa">SMOKE</span>
+            <span class="task-title">Regression suite — checkout</span>
+            <span>QA-1038 · 8 pts · In Progress</span>
+          </div>
+          <div class="task-card">
+            <span class="task-tag tag-qa">INTEG</span>
+            <span class="task-title">Cross-browser compat matrix</span>
+            <span class="task-meta">QA-1039 · 5 pts · Review</span>
+          </div>
+          <div class="task-card">
+            <span class="task-tag tag-qa">A11Y</span>
+            <span class="task-title">WCAG audit — form inputs</span>
+            <span class="task-meta">QA-1040 · 3 pts · Blocked</span>
+          </div>
+        </div>
+        <!-- Defects Column -->
+        <div class="sprint-column col-defects">
+          <div class="col-header">
+            <span class="col-dot dot-c"></span>
+            <span class="col-title col-title-c">DEFECTS</span>
+            <span class="col-count count-c">2</span>
+          </div>
+          <div class="col-divider divider-c"></div>
+          <div class="task-card">
+            <span class="task-tag tag-defects">P1</span>
+            <span class="task-title">Cart total miscalculation on iOS</span>
+            <span class="task-meta">BUG-287 · Critical · 2d ago</span>
+          </div>
+          <div class="task-card">
+            <span class="task-tag tag-defects">P2</span>
+            <span class="task-title">Search results 500 on empty query</span>
+            <span class="task-meta">BUG-291 · Major · 6h ago</span>
+          </div>
         </div>
       </div>
       <div>
-        <div>
-          <div class="dict-word word-c">
-            <i data-lucide="bug"></i>
-            <span>"Can't reproduce"</span>
-          </div>
-          <p>Developer magic spell that makes bugs invisible — but only when they're watching.</p>
-        </div>
-        <div>
-          <div class="dict-word word-d">
-            <i data-lucide="timer"></i>
-            <span>"Quick fix before release"</span>
-          </div>
-          <p>Famous last words. The fix that spawns 3 new bugs and a mandatory overtime pizza night.</p>
-        </div>
+        <span>I ❤ BUG HUNTING</span>
+      </div>
+    </section>
+
+    <!-- FUN QA DICTIONARY SECTION -->
+    <section>
+      <div>
+        <span>
+          <i data-lucide="heart"></i>
+          GIRLS IN QA EDITION
+        </span>
+        <h2>THE QAFFEINE DICTIONARY</h2>
+        <p>Essential terms redefined by women who actually test the code</p>
       </div>
       <div>
         <div>
-          <div class="dict-word word-a">
-            <i data-lucide="message-circle"></i>
-            <span>"The requirements were clear"</span>
+          <div>
+            <div class="dict-word word-a">
+              <i data-lucide="coffee"></i>
+              <span>"It works on my machine"</span>
+            </div>
+            <p>
+              Translation: I didn't test it anywhere else and I'm hoping you
+              won't either.
+            </p>
           </div>
-          <p>Narrator: They were not. The PM wrote them at 2 AM and even they can't explain them now.</p>
+          <div>
+            <div class="dict-word word-b">
+              <i data-lucide="shield"></i>
+              <span>"Minor UI issue"</span>
+            </div>
+            <p>
+              What the dev calls it when the entire page looks like a Picasso
+              painting on mobile.
+            </p>
+          </div>
         </div>
         <div>
-          <div class="dict-word word-b">
-            <i data-lucide="sparkles"></i>
-            <span>"Edge case"</span>
+          <div>
+            <div class="dict-word word-c">
+              <i data-lucide="bug"></i>
+              <span>"Can't reproduce"</span>
+            </div>
+            <p>
+              Developer magic spell that makes bugs invisible — but only when
+              they're watching.
+            </p>
           </div>
-          <p>What devs call the scenario 80% of real users encounter. We call it 'Tuesday'.</p>
+          <div>
+            <div class="dict-word word-d">
+              <i data-lucide="timer"></i>
+              <span>"Quick fix before release"</span>
+            </div>
+            <p>
+              Famous last words. The fix that spawns 3 new bugs and a mandatory
+              overtime pizza night.
+            </p>
+          </div>
+        </div>
+        <div>
+          <div>
+            <div class="dict-word word-a">
+              <i data-lucide="message-circle"></i>
+              <span>"The requirements were clear"</span>
+            </div>
+            <p>
+              Narrator: They were not. The PM wrote them at 2 AM and even they
+              can't explain them now.
+            </p>
+          </div>
+          <div>
+            <div class="dict-word word-b">
+              <i data-lucide="sparkles"></i>
+              <span>"Edge case"</span>
+            </div>
+            <p>
+              What devs call the scenario 80% of real users encounter. We call
+              it 'Tuesday'.
+            </p>
+          </div>
         </div>
       </div>
-    </div>
-    <div>
-      <i data-lucide="quote"></i>
-      <p>"Behind every successful software release, there's a QA woman who found 47 bugs the devs said didn't exist."
+      <div>
+        <i data-lucide="quote"></i>
+        <p>
+          "Behind every successful software release, there's a QA woman who
+          found 47 bugs the devs said didn't exist."
+        </p>
+        <span>— Ancient QA proverb, circa last Tuesday's standup</span>
+      </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <div></div>
+      <div>
+        <div>
+          <i data-lucide="coffee"></i>
+          <span>QAFFEINE</span>
+          <i data-lucide="coffee"></i>
+        </div>
+        <nav>
+          <a href="#">ABOUT</a>
+          <a href="#">TEAM</a>
+          <a href="#">SPRINTS</a>
+          <a href="#">CONTACT</a>
+        </nav>
+      </div>
+      <p>
+        &copy; 2026 Qaffeine — Czechitas DA Testing Academy. All bugs will be
+        found.
       </p>
-      <span>— Ancient QA proverb, circa last Tuesday's standup</span>
-    </div>
-  </section>
+    </footer>
 
-  <!-- FOOTER -->
-  <footer class="footer">
-    <div class="footer-divider"></div>
-    <div class="footer-content">
-      <div class="footer-logo">
-        <i data-lucide="coffee"></i>
-        <span class="footer-logo-text">QAFFEINE</span>
-        <i data-lucide="coffee"></i>
-      </div>
-      <nav class="footer-nav">
-        <a href="#">ABOUT</a>
-        <a href="#">TEAM</a>
-        <a href="#">SPRINTS</a>
-        <a href="#">CONTACT</a>
-      </nav>
-    </div>
-    <p class="copyright">&copy; 2026 Qaffeine — Czechitas DA Testing Academy. All bugs will be found.</p>
-  </footer>
-
-<script src="done.js"></script>
-<script src="https://unpkg.com/lucide@latest"></script>
-<script>lucide.createIcons();</script>
-</body>
-
+    <script src="done.js"></script>
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+  </body>
 </html>
